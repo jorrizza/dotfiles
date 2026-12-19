@@ -152,4 +152,3 @@ cached_completion minikube completion bash
 cached_completion helm completion bash
 cached_completion helmfile completion bash
 cached_completion k9s completion bash
-cached_completion poetry completions bash

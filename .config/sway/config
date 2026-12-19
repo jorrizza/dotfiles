@@ -131,23 +131,6 @@ mode "resize" {
 
 bindsym $mod+r mode "resize"
 
-# Start swaybar to display a workspace bar (plus the system information i3status
-# finds out, if available)
-bar {
-	position top
-	status_command bumblebee-status -m playerctl cpu memory battery-upower network time -p time.format="%Y-%m-%d %H:%M:%S" -p memory.format="{percent:.1f}%" -p playerctl.layout=playerctl.song -t solarized
-	#status_command ~/src/zwaybar/zig-out/bin/zwaybar
-	colors {
-		background #002b36
-		statusline #839496
-		separator  #586e75
-		focused_workspace  #b58900 #b58900 #002b36
-		active_workspace   #586e75 #586e75 #002b36
-		inactive_workspace #073642 #002b36 #839496
-		urgent_workspace   #dc322f #dc322f #fdf6e3
-	}
-}
-
 # More colours
 client.focused          #002b36 #586e75 #fdf6e3 #268bd2 #586e75
 client.focused_inactive #002b36 #073642 #839496 #073642 #073642
@@ -192,6 +175,9 @@ bindsym Control+Alt+Print exec screenrecorder
 # Lock screen
 bindsym $mod+Control+l exec swaylock -i ~/.config/sway/forbidden.png -s center -c 002b36
 exec swayidle before-sleep 'swaylock -i ~/.config/sway/forbidden.png -s center -c 002b36'
+
+# Top bar
+exec waybar
 
 # xrdb
 exec xrdb -load ~/.Xresources

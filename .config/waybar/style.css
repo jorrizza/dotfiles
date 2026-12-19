@@ -2,6 +2,8 @@
     /* `otf-font-awesome` is required to be installed for icons */
     font-family: FontAwesome, Terminus;
     font-size: 8pt;
+    padding: 0;
+    margin: -1;
 }
 
 window#waybar {
@@ -44,9 +46,9 @@ button {
 /* } */
 
 #workspaces button {
-    padding: 1px;
     color: #586e75;
     background-color: #002b36;
+    padding: 0 .15em
 }
 
 #workspaces button:hover {
@@ -141,14 +143,6 @@ label:focus {
 #memory {
     color: #fdf6e3;
     background-color: #586e75;
-}
-
-#disk {
-    background-color: #964B00;
-}
-
-#backlight {
-    background-color: #90b1b1;
 }
 
 #network {

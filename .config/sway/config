@@ -131,6 +131,10 @@ mode "resize" {
 
 bindsym $mod+r mode "resize"
 
+bar {
+    swaybar_command waybar
+}
+
 # More colours
 client.focused          #002b36 #586e75 #fdf6e3 #268bd2 #586e75
 client.focused_inactive #002b36 #073642 #839496 #073642 #073642
@@ -175,9 +179,6 @@ bindsym Control+Alt+Print exec screenrecorder
 # Lock screen
 bindsym $mod+Control+l exec swaylock -i ~/.config/sway/forbidden.png -s center -c 002b36
 exec swayidle before-sleep 'swaylock -i ~/.config/sway/forbidden.png -s center -c 002b36'
-
-# Top bar
-exec waybar
 
 # xrdb
 exec xrdb -load ~/.Xresources
